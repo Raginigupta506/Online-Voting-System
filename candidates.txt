@@ -1,0 +1,3 @@
+50,ragini,jantaparty
+70,aman,localparty
+10,jantaparty,partyyy
